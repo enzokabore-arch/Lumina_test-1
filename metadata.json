@@ -1,0 +1,6 @@
+{
+  "name": "Chat IA",
+  "description": "Un simple chat interactif propulsé par l'intelligence artificielle Gemini en français.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
